@@ -31,11 +31,6 @@ I’m a **Computer Science student at FAST University**, passionate about buildi
 
 ---
 
-## 📊 GitHub Stats
-![Zeshan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Zeshan&show_icons=true&theme=radical)
-
----
-
 ## 🔥 Featured Projects
 - **Game Store System** *(C#, SQL Server, WinForms)*  
 - **Online Banking System** *(C#, SQL, OOP)*  
